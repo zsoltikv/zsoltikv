@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t d">
+<title id="t">Containment warning</title><desc id="d">An original sci-fi containment warning panel with a pulsing amber alarm and animated status bar.</desc>
+<defs>
+ <linearGradient id="b" x2="0" y2="1"><stop stop-color="#18231c"/><stop offset="1" stop-color="#080c09"/></linearGradient>
+ <filter id="g"><feGaussianBlur stdDeviation="4" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="190" rx="10" fill="url(#b)" stroke="#58735d"/>
+<path d="M20 20H1180V170H20Z" fill="none" stroke="#9bff8a" stroke-opacity=".25"/>
+<g font-family="monospace">
+ <text x="55" y="58" fill="#9bff8a" font-size="13" letter-spacing="4">SEVASTOPOL // CONTAINMENT PROTOCOL</text>
+ <text x="55" y="105" fill="#c58b42" font-size="30" font-weight="bold" letter-spacing="3" filter="url(#g)">MOTION DETECTED</text>
+ <text x="55" y="137" fill="#9bff8a" font-size="12" opacity=".7">PLEASE PROCEED TO THE NEAREST SAFE ROOM.</text>
+ <circle cx="1110" cy="88" r="23" fill="#c58b42" opacity=".12"/>
+ <circle cx="1110" cy="88" r="8" fill="#c58b42" filter="url(#g)"><animate attributeName="opacity" values="1;.15;1" dur="1.2s" repeatCount="indefinite"/></circle>
+ <text x="1110" y="130" fill="#c58b42" font-size="9" text-anchor="middle">DANGER</text>
+</g>
+<rect x="55" y="151" width="1090" height="3" rx="2" fill="#25382b"/>
+<rect x="55" y="151" width="250" height="3" rx="2" fill="#9bff8a">
+ <animate attributeName="width" values="80;1090;80" dur="5s" repeatCount="indefinite"/>
+</rect>
+</svg>
